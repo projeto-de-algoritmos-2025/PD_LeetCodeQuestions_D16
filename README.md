@@ -14,45 +14,36 @@
 Este repositório apresenta soluções para quatro problemas do LeetCode, organizadas por linguagem e nível de dificuldade:
 
 ### C++
-- [1. Question](https://leetcode.com/problems/) **(Medium)**
+- [1. Question - Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) **(Hard)**
 
-- [2. Question](https://leetcode.com/problems/) **(Hard)**
+- [2. Question - Edit Distance](https://leetcode.com/problems/edit-distance) **(Medium)**
+
+- [3. Question - Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences) **(Hard)**
 
 ---
 
-### C\#
-- [3. Question](https://leetcode.com/problems/) **(Medium)**
-
-- [4. Question](https://leetcode.com/problems/) **(Hard)**
 ## Screenshots
 
 ### Visualização 
 
 #### C++
 
-- Question 
-![]()
+- 1. Question 
+![Primeira Questão](assets/primeira.png)
 
-- Question
-![]()
+- 2. Question
+![Segunda Questão](assets/segunda.png)
 
+- 3. Question
+![Terceira Questão](assets/terceira.png)
 
-#### C\#
-- Question
-![]()
-
-- Question
-![]()
-
----
 
 ## Instalação
 
-**Linguagem**: C++ e C# <br>
+**Linguagem**: C++ <br>
 
 **Pré-requisitos:**
 
-- .NET SDK: versão 10
 - Ferramentas de linha de comando: git, bash (ou terminal equivalente)
 
 ## Passo a passo
@@ -82,11 +73,6 @@ Para compilar e executar a validação desta questão, utilize o comando:
 g++ ./Solutions/cpp/Question.cpp -o ./out.o && ./out.o && rm ./out.o
 ```
 
-### 3. Compilar e executar soluções C#
-
-Os comandos a seguir devem ser executados a partir da raiz do repositório clonado.
-> OBS.: Para submssão em juízes como leetcode, submeter apenas classe Solution.
-
 #### Executando as Soluções
 
 #### **Questão**
@@ -107,14 +93,8 @@ dotnet run --project Solutions/csharp/Question
 
 ## Apresentação
 
-Vídeo disponível em: [Apresentação D16](https://youtu.be/)
+Vídeo disponível em: [Apresentação D16](https://youtu.be/5jXkKmceepM)
 
 ## Outros
 
 Para dúvidas, sugestões ou melhorias, entre em contato com os autores.
-
-
-
-
-
-
